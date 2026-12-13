@@ -9,18 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{
-  --bg:#f4f7f8; --surface:#ffffff; --ink:#12222b; --muted:#4d6370;
-  --primary:#0b4f6c; --accent:#b98a2e; --line:#d5e0e5; --on-primary:#ffffff;
-  color-scheme:light;
-}
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){
-    --bg:#0e171c; --surface:#142229; --ink:#e6eef2; --muted:#9db3bf;
-    --primary:#6fb7d6; --accent:#d9ae56; --line:#27404c; --on-primary:#0e171c;
-    color-scheme:dark;
-  }
-}
+:root{--bg:#F7F5EF;--surface:#fff;--ink:#1A1A19;--muted:#48625B;--primary:#0D4B3A;--accent:#B99457;--line:#DFE3DB;--on-primary:#fff;color-scheme:light}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{
@@ -62,14 +51,18 @@ li::marker{color:var(--accent)}
 .btn:hover{opacity:.9}
 .btn:focus-visible{outline:3px solid var(--accent); outline-offset:3px}
 footer{padding:1.5rem 0 3rem; color:var(--muted); font-size:.9rem}
+header.hero{text-align:center;padding:40px 0}header.hero p{margin:0 auto}
+.cta{border-radius:14px;background:#093226}.btn{border-radius:8px;border-color:#D7BD83}.btn.solid{background:#D7BD83;color:#093226}section.service{border-radius:10px}
+main.wrap{padding-top:2.5rem}
+.hero-mark{display:block;margin:0 auto 18px;width:120px;height:120px;object-fit:contain;background:#fff;border-radius:14px}
 </style>
 <link rel="stylesheet" href="/site-chrome.css"></head>
 <body>
-<a href="/" style="position:absolute;top:12px;right:12px;z-index:5;background:#0D4B3A;color:#F7F5EF;padding:8px 14px;border-radius:8px;font:700 14px Tahoma,Arial,sans-serif;text-decoration:none">→ الرئيسية</a>
+<header class="pp-nav"><div class="pp-wrap"><a class="pp-logo" href="/" aria-label="بروفيشنال بلس"><img src="/assets/logo.png" alt="بروفيشنال بلس" width="72" height="72"></a><a class="pp-home" href="/"><span aria-hidden="true">→</span> الرئيسية</a><nav id="pp-links" class="pp-links" aria-label="التنقل الرئيسي"><a href="/">الرئيسية</a><a href="/services/">الخدمات</a><a href="/funding-sources.html">جهات التمويل</a><a href="/blog/">المدونة</a><a href="/calculator.html">حاسبة الجدوى والتمويل</a><a href="/previous-work.html">سابقة الأعمال</a><a href="/contact/">تواصل معنا</a></nav><button type="button" class="pp-btn" data-book>احجز استشارة</button><button type="button" class="pp-menu" aria-label="القائمة" aria-expanded="false" aria-controls="pp-links">☰</button></div></header>
 
 <header class="hero">
   <div class="wrap">
-    <a class="hero-logo" href="/" aria-label="بروفيشنال بلس - الرئيسية"><img src="/assets/logo.png" alt="بروفيشنال بلس" width="72" height="72"></a>
+    <img class="hero-mark" src="/assets/logo.png" alt="شعار بروفيشنال بلس" width="120" height="120">
     <h1>خدمات إعداد دراسات الجدوى وتجهيز ملفات التمويل وفق اشتراطات صندوق التنمية الصناعية السعودي</h1>
     <p>احصل على دراسة جدوى متكاملة وملف تمويلي متوافق مع متطلبات صندوق التنمية الصناعية السعودي.</p>
   </div>
@@ -169,6 +162,7 @@ footer{padding:1.5rem 0 3rem; color:var(--muted); font-size:.9rem}
     <p>لا تترك إعداد ملف التمويل للاجتهادات الشخصية. احصل على دعم استشاري متخصص لإعداد دراسة جدوى متكاملة وتجهيز المستندات المطلوبة وفق اشتراطات صندوق التنمية الصناعية السعودي.</p>
     <p><strong>تواصل معنا الآن لمناقشة مشروعك وتحديد نطاق الخدمات والمستندات المطلوبة لإعداد ملفك التمويلي.</strong></p>
     <div class="btns">
+      <a class="btn" href="/calculator.html">ارجع إلى الحاسبة</a>
       <!-- غيّر الروابط التالية إلى رابط واتساب أو البريد أو صفحة الاتصال الخاصة بك -->
       <a class="btn solid" href="https://wa.me/201043610816?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9%20%D8%A8%D8%AE%D8%B5%D9%88%D8%B5%20%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF%20%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D8%AC%D8%AF%D9%88%D9%89%20%D9%88%D9%85%D9%84%D9%81%20%D8%AA%D9%85%D9%88%D9%8A%D9%84%20%D9%88%D9%81%D9%82%20%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D8%B7%D8%A7%D8%AA%20%D8%B5%D9%86%D8%AF%D9%88%D9%82%20%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A." target="_blank" rel="noopener">اطلب استشارة الآن (واتساب)</a>
       <a class="btn" href="mailto:professionalplus.consulting@gmail.com?subject=%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9%3A%20%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D8%AC%D8%AF%D9%88%D9%89%20%D9%88%D9%85%D9%84%D9%81%20%D8%AA%D9%85%D9%88%D9%8A%D9%84%20%D8%B5%D9%86%D8%AF%D9%88%D9%82%20%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D9%8A%D8%A9&body=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D9%85%D9%86%D8%A7%D9%82%D8%B4%D8%A9%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D9%8A%20%D9%88%D8%AA%D8%AD%D8%AF%D9%8A%D8%AF%20%D9%86%D8%B7%D8%A7%D9%82%20%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D9%88%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%86%D8%AF%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D8%B7%D9%84%D9%88%D8%A8%D8%A9.">تواصل عبر البريد</a>
@@ -176,7 +170,7 @@ footer{padding:1.5rem 0 3rem; color:var(--muted); font-size:.9rem}
   </div>
 </main>
 
-<footer class="pp-footer"><div class="pp-wrap"><div><strong>بروفيشنال بلس</strong><br>استشارات اقتصادية ودراسات جدوى<br>القاهرة · مصر<br><button type="button" class="pp-btn" data-book>احجز استشارة</button></div><div><a href="/services/">الخدمات</a><br><a href="/blog/">المدونة</a><br><a href="/calculator.html">حاسبة الجدوى والتمويل</a><a href="/previous-work.html">سابقة الأعمال</a><br><a href="/contact/">تواصل معنا</a></div><div>هاتف: <a href="tel:+201043610816" dir="ltr">+201043610816</a><br><a href="mailto:professionalplus.consulting@gmail.com">professionalplus.consulting@gmail.com</a><br>© 2026 بروفيشنال بلس. جميع الحقوق محفوظة.</div></div></footer>
+<footer class="pp-footer"><div class="pp-wrap"><div><strong>بروفيشنال بلس</strong><br>استشارات اقتصادية ودراسات جدوى<br>القاهرة · مصر<br><button type="button" class="pp-btn" data-book>احجز استشارة</button></div><div><a href="/services/">الخدمات</a><br><a href="/blog/">المدونة</a><br><a href="/calculator.html">حاسبة الجدوى والتمويل</a><br><a href="/previous-work.html">سابقة الأعمال</a><br><a href="/contact/">تواصل معنا</a></div><div>هاتف: <a href="tel:+201043610816" dir="ltr">+201043610816</a><br><a href="mailto:professionalplus.consulting@gmail.com">professionalplus.consulting@gmail.com</a><br>© 2026 بروفيشنال بلس. جميع الحقوق محفوظة.</div></div></footer>
 
 <script src="/site-chrome.js"></script>
 <script src="/protect.js"></script>
