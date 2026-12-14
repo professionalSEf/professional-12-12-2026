@@ -843,7 +843,7 @@
 
     function openProposalModal(defaultServiceId) {
       renderCheckboxes(defaultServiceId);
-      document.getElementById("docDate").textContent = new Date().toLocaleDateString('ar-EG');
+      document.getElementById("docDate").textContent = new Date().toLocaleDateString('en-GB');
       document.getElementById("docRef").textContent = "PPC-" + Math.floor(1000 + Math.random() * 9000);
       updateProposal();
       document.getElementById("proposalModal").style.display = "block";
